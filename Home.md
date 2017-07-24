@@ -3,7 +3,8 @@ Welcome to the webpack wiki!
 Features:
 
 * All the goodness of the Webpack (full) generator
-* node-sass
+* `node-sass`
+* `font-awesome`
 * Bulma UI library
 * Oauth2 
   * Facebook
