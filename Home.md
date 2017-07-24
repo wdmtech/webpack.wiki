@@ -1,6 +1,6 @@
-Welcome to the webpack wiki!
+# Welcome to the webpack wiki!
 
-Features:
+## Features:
 
 * All the goodness of the Webpack (full) generator
 * `node-sass`
@@ -11,6 +11,6 @@ Features:
   * Google 
   * Github
 
-Coming soon:
+## Planned features: (see [plan](https://github.com/wdmtech/webpack/projects/1))
 
 * File uploads using Dropzone
