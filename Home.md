@@ -5,6 +5,8 @@
 * All the goodness of the Webpack (full) generator
 * `node-sass`
 * `font-awesome`
+* Vue-tooltips
+* Element-UI
 * Bulma UI library
 * Oauth2 
   * Facebook
